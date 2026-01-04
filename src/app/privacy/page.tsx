@@ -93,8 +93,8 @@ export default function PrivacyPolicy() {
         <h2 className="heading-2">Contact Us</h2>
         <p className="body-text">
           If you have any questions about this Privacy Policy, please contact us at{" "}
-          <a href="mailto:corgigames@gmail.com" className="link">
-            corgigames@gmail.com
+          <a href="mailto:corgigamesapp@gmail.com" className="link">
+            corgigamesapp@gmail.com
           </a>
           .
         </p>

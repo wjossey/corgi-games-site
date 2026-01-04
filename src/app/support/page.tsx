@@ -21,10 +21,10 @@ export default function Support() {
             The best way to reach us is by email:
           </p>
           <a
-            href="mailto:corgigames@gmail.com"
+            href="mailto:corgigamesapp@gmail.com"
             className="inline-block px-6 py-3 bg-coral text-white rounded-lg font-medium hover:bg-coral-dark transition-colors"
           >
-            corgigames@gmail.com
+            corgigamesapp@gmail.com
           </a>
         </div>
 
@@ -57,8 +57,8 @@ export default function Support() {
               </h3>
               <p className="body-text">
                 Email us at{" "}
-                <a href="mailto:corgigames@gmail.com" className="link">
-                  corgigames@gmail.com
+                <a href="mailto:corgigamesapp@gmail.com" className="link">
+                  corgigamesapp@gmail.com
                 </a>{" "}
                 with a description of the issue and your device info.
               </p>

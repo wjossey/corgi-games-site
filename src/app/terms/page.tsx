@@ -64,8 +64,8 @@ export default function TermsOfService() {
         <h2 className="heading-2">Contact Us</h2>
         <p className="body-text">
           If you have any questions about these Terms of Service, please contact us at{" "}
-          <a href="mailto:corgigames@gmail.com" className="link">
-            corgigames@gmail.com
+          <a href="mailto:corgigamesapp@gmail.com" className="link">
+            corgigamesapp@gmail.com
           </a>
           .
         </p>
